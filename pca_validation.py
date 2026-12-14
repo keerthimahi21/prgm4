@@ -81,7 +81,7 @@ columns=[
     f"Principal_Component_{i+1}"
     for i in range(reduced_data.shape[1])
 ]
-reduced_df=pd.Dataframe(
+reduced_df=pd.DataFrame(
     reduced_data,
     columns=columns
 )
